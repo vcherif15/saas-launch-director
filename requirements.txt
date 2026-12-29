@@ -1,0 +1,4 @@
+skia-python
+uharfbuzz
+numpy
+opencv-python-headless

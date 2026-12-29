@@ -1,0 +1,134 @@
+[
+ [
+  "subject scale % of width",
+  "True",
+  "{'line': 35.1, 'wave': 26.4, 'name': 22.2}",
+  "by scene kind"
+ ],
+ [
+  "too-big moments",
+  "True",
+  "0",
+  "<= 1"
+ ],
+ [
+  "text margins",
+  "True",
+  "0",
+  "0 text boxes outside 5%"
+ ],
+ [
+  "text collisions",
+  "True",
+  "0",
+  "0 overlaps > 8%, 0 covered > 12%"
+ ],
+ [
+  "smallest film text",
+  "True",
+  "ok",
+  ">= 1.9% of height (note 1.0%)"
+ ],
+ [
+  "depth planes / blur spread px",
+  "True",
+  "{'line': '2p 0px', 'wave': '3p 4.6px', 'name': '3p 7.9px'}",
+  "3 planes and 3px (type/logo 2)"
+ ],
+ [
+  "scenes with a picture",
+  "True",
+  "2/3",
+  ">= 50%"
+ ],
+ [
+  "read time",
+  "True",
+  "ok",
+  "0.2 s/word + 0.35 s"
+ ],
+ [
+  "words per line",
+  "True",
+  "4",
+  "<= 7"
+ ],
+ [
+  "banned wording",
+  "True",
+  "0",
+  "no final stop, dots, dashes, lists, emoji, stock words"
+ ],
+ [
+  "scene rhythm",
+  "True",
+  "spread 0.20, 3 scenes",
+  "spread >= 0.18, no 3 equal in a row"
+ ],
+ [
+  "transition variety",
+  "True",
+  "2 kinds, top 50%",
+  "top <= 40%, never twice running (match excepted)"
+ ],
+ [
+  "something crosses the cut",
+  "True",
+  "2/2 cuts; without: []",
+  ">= 66% of cuts, layer moves <= 12%"
+ ],
+ [
+  "longest freeze",
+  "True",
+  "0 frames (t=0.0s)",
+  "<= 12 before the end hold"
+ ],
+ [
+  "longest empty frame run",
+  "True",
+  "3 frames (t=0.1s)",
+  "<= 3"
+ ],
+ [
+  "navy / purple ground",
+  "True",
+  "0.0%",
+  "<= 3% of pixels"
+ ],
+ [
+  "neighbours too alike",
+  "True",
+  "ok",
+  "mean difference >= 5/255"
+ ],
+ [
+  "every sound has its action",
+  "True",
+  "12 cues",
+  "named layer changes within 0.1 s"
+ ],
+ [
+  "air only when something travels",
+  "True",
+  "ok",
+  ">= 40 px"
+ ],
+ [
+  "sound variety",
+  "True",
+  "8 kinds, top key 4/12",
+  "one kind <= 40%"
+ ],
+ [
+  "loudness",
+  "True",
+  "-14.8 LUFS",
+  "-16 to -13"
+ ],
+ [
+  "true peak",
+  "True",
+  "-1.8 dBTP",
+  "<= -1.0"
+ ]
+]

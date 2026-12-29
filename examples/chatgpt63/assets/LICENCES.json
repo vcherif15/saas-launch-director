@@ -1,0 +1,26 @@
+{
+ "shop.mp4": {
+  "source": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Butter_Cream_Bakery_%26_Diner_-_February_2024_-_Sarah_Stierch.webm",
+  "licence": "CC BY 4.0",
+  "by": "Sarah Stierch",
+  "taken": "0s +26s"
+ },
+ "f1902.mp4": {
+  "source": "https://upload.wikimedia.org/wikipedia/commons/1/16/Fun_in_a_Bakery_Shop_%281902%29.webm",
+  "licence": "Public domain",
+  "by": "Edwin S. Porter",
+  "taken": "0s +7s"
+ },
+ "dough.mp4": {
+  "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/PortoBay_Christmas_Tips_--_King_Cake_%22Bolo-Rei%22_Recipe.webm",
+  "licence": "CC BY 3.0",
+  "by": "PortoBay Hotels",
+  "taken": "dough segment, 3s"
+ },
+ "hands.mp4": {
+  "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/PortoBay_Christmas_Tips_--_King_Cake_%22Bolo-Rei%22_Recipe.webm",
+  "licence": "CC BY 3.0",
+  "by": "PortoBay Hotels",
+  "taken": "hands segment, 4s"
+ }
+}
