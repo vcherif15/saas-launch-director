@@ -18,7 +18,7 @@ Linux also needs libEGL. Fonts, props, example footage and the starter
 test films are binary and ship in the release ZIP; fetch them in place:
 
 ```
-./fetch_binaries.sh
+bash fetch_binaries.sh
 ```
 
 ## Use
